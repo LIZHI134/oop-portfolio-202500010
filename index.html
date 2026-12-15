@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LISHENGYUAN — Portfolio (OOP)</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header id="top">
+    <h1>LISHENGYUAN</h1>
+    <p class="subtitle">Computer Science Student · Student ID 202500010 · Aspiring Web Developer</p>
+    <p id="greeting"></p>
+    <p id="clock"></p>
+
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-btn" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- About Me -->
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <div class="bio-content">
+        <p>
+          Hello! Welcome to my personal website.<br>
+          I am a Computer Science student at HUFS, learning web development,
+          databases and object-oriented programming.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="card">
+      <h2>Skills &amp; Interests</h2>
+      <div class="skills-grid">
+        <div>
+          <h3>Technical Skills</h3>
+          <ul id="skill-list"></ul>
+        </div>
+        <div>
+          <h3>Learning Goals</h3>
+          <ol>
+            <li>Master HTML structural design</li>
+            <li>Learn CSS styling &amp; layouts</li>
+            <li>Implement interactive JavaScript</li>
+            <li>Practice object-oriented design</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="card">
+      <h2>Education History</h2>
+      <table class="styled-table">
+        <thead>
+          <tr><th>Year</th><th>Degree / Certificate</th><th>Institution</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025 - Present</td>
+            <td>B.S. Computer Science</td>
+            <td>Hankuk University of Foreign Studies</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Projects: rendered by the PortfolioController OOP layer -->
+    <section id="projects" class="card">
+      <h2>Featured Projects</h2>
+
+      <div class="filter-bar">
+        <input type="text" id="search-box" placeholder="Search projects by title or tag ..." aria-label="Search projects">
+        <div id="tag-filters" class="tag-filters" role="group" aria-label="Tag filters"></div>
+      </div>
+
+      <p id="project-count" class="project-count" aria-live="polite"></p>
+      <div id="project-list" class="project-grid"></div>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out through the channel below.</p>
+    <ul class="contact-list">
+      <li><strong>Email:</strong> <a href="mailto:202500010@hufs.ac.kr">202500010@hufs.ac.kr</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com" target="_blank" rel="noopener">github.com</a></li>
+    </ul>
+    <p><a href="#top" class="top-link">Back to Top ↑</a></p>
+  </footer>
+
+  <script src="js/models.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
